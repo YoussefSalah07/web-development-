@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 600px;
+  max-width: 90%;
+  margin: 60px auto;
+}
+
+.comment-input {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.comment-input input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid black;
+  border-radius: 10px;
+  outline: none;
+}
+
+.comment-input button {
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0 24px;
+  cursor: pointer;
+}
+
+.comment {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: black;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.circle {
+  background: #f0f0f0;
+  padding: 10px 16px;
+  border-radius: 12px;
+}
+
+.circle p {
+  margin: 4px 0 0;
+}
